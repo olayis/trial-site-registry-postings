@@ -1,0 +1,234 @@
+{
+ "description": "Frozen ClinicalTrials.gov posting histories for three North America vaccine trials, split into regional slices. Each slice lists, for its states, every dated posting observation of every study site.",
+ "trials": [
+  {
+   "trial_id": "NCT04424316",
+   "trial_title": "RSV vaccine efficacy trial in older adults (RENOIR)"
+  },
+  {
+   "trial_id": "NCT04611802",
+   "trial_title": "COVID-19 vaccine efficacy trial (PREVENT-19)"
+  },
+  {
+   "trial_id": "NCT04368728",
+   "trial_title": "COVID-19 vaccine safety and efficacy trial"
+  }
+ ],
+ "slices": [
+  {
+   "file": "region_01.json",
+   "states": [
+    "California"
+   ],
+   "observations": 3158,
+   "site_locations": 46
+  },
+  {
+   "file": "region_02.json",
+   "states": [
+    "Texas"
+   ],
+   "observations": 4280,
+   "site_locations": 43
+  },
+  {
+   "file": "region_03.json",
+   "states": [
+    "Florida"
+   ],
+   "observations": 1322,
+   "site_locations": 33
+  },
+  {
+   "file": "region_04.json",
+   "states": [
+    "North Carolina"
+   ],
+   "observations": 1530,
+   "site_locations": 30
+  },
+  {
+   "file": "region_05.json",
+   "states": [
+    "New York"
+   ],
+   "observations": 1660,
+   "site_locations": 24
+  },
+  {
+   "file": "region_06.json",
+   "states": [
+    "Ohio"
+   ],
+   "observations": 860,
+   "site_locations": 19
+  },
+  {
+   "file": "region_07.json",
+   "states": [
+    "Arizona"
+   ],
+   "observations": 922,
+   "site_locations": 17
+  },
+  {
+   "file": "region_08.json",
+   "states": [
+    "Louisiana"
+   ],
+   "observations": 1702,
+   "site_locations": 16
+  },
+  {
+   "file": "region_09.json",
+   "states": [
+    "Georgia",
+    "Quebec"
+   ],
+   "observations": 862,
+   "site_locations": 16
+  },
+  {
+   "file": "region_10.json",
+   "states": [
+    "Idaho",
+    "Oregon"
+   ],
+   "observations": 1346,
+   "site_locations": 16
+  },
+  {
+   "file": "region_11.json",
+   "states": [
+    "Hawaii",
+    "Nebraska",
+    "West Virginia"
+   ],
+   "observations": 1243,
+   "site_locations": 16
+  },
+  {
+   "file": "region_12.json",
+   "states": [
+    "Mississippi",
+    "Virginia"
+   ],
+   "observations": 1033,
+   "site_locations": 16
+  },
+  {
+   "file": "region_13.json",
+   "states": [
+    "Montana",
+    "Rhode Island"
+   ],
+   "observations": 928,
+   "site_locations": 16
+  },
+  {
+   "file": "region_14.json",
+   "states": [
+    "Indiana",
+    "North Dakota",
+    "Utah"
+   ],
+   "observations": 916,
+   "site_locations": 16
+  },
+  {
+   "file": "region_15.json",
+   "states": [
+    "Alabama",
+    "Michigan"
+   ],
+   "observations": 1607,
+   "site_locations": 15
+  },
+  {
+   "file": "region_16.json",
+   "states": [
+    "Arkansas",
+    "Pennsylvania"
+   ],
+   "observations": 1149,
+   "site_locations": 15
+  },
+  {
+   "file": "region_17.json",
+   "states": [
+    "Connecticut",
+    "Tennessee"
+   ],
+   "observations": 607,
+   "site_locations": 15
+  },
+  {
+   "file": "region_18.json",
+   "states": [
+    "South Carolina",
+    "South Dakota"
+   ],
+   "observations": 919,
+   "site_locations": 15
+  },
+  {
+   "file": "region_19.json",
+   "states": [
+    "Illinois",
+    "Washington"
+   ],
+   "observations": 1099,
+   "site_locations": 15
+  },
+  {
+   "file": "region_20.json",
+   "states": [
+    "Colorado",
+    "Oklahoma",
+    "Wisconsin"
+   ],
+   "observations": 1591,
+   "site_locations": 15
+  },
+  {
+   "file": "region_21.json",
+   "states": [
+    "District of Columbia",
+    "Kentucky",
+    "Minnesota"
+   ],
+   "observations": 719,
+   "site_locations": 16
+  },
+  {
+   "file": "region_22.json",
+   "states": [
+    "Iowa",
+    "New Jersey",
+    "Nova Scotia"
+   ],
+   "observations": 1347,
+   "site_locations": 15
+  },
+  {
+   "file": "region_23.json",
+   "states": [
+    "Kansas",
+    "Massachusetts",
+    "Missouri"
+   ],
+   "observations": 1033,
+   "site_locations": 16
+  },
+  {
+   "file": "region_24.json",
+   "states": [
+    "Maryland",
+    "Nevada",
+    "New Mexico"
+   ],
+   "observations": 598,
+   "site_locations": 16
+  }
+ ]
+}
